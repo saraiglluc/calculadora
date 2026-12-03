@@ -1,0 +1,7 @@
+Me ENCANTA venir a clase por las tardes 
+
+Crear una rama que cuelga de main, llamada ausencias, crea un archivo 
+llamado faltas.txt lo rellenais, sube el archivo faltas.txt a la rama
+ausencias, comprueba en github que sea correcto.
+Modifica faltas.txt y en su ultima linea poned: ¡esto es un escandalo!
+Actualiza el repostorio de github (haz el commit y push)
